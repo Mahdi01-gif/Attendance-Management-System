@@ -19,14 +19,12 @@ $stmt->execute();
 
 $result = $stmt->get_result();
 
-// 4. Verify user and password
 if ($result->num_rows == 1) {
 
     $user = $result->fetch_assoc();
 
     if (password_verify($password, $user['password'])) {
 
-        // 5. Start session
         session_start();
 
         session_regenerate_id(true);
