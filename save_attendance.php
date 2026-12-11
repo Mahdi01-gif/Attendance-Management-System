@@ -1,6 +1,6 @@
 
 <?php
-/* Implemented by Hossein Meriem Dalia */
+/* Implemented by MAOUCHE ABDERRAHMANE */
 $conn = mysqli_connect("localhost","root","","attendance");
 $student_id = $_POST['student_id'];
 $present = $_POST['present'];
