@@ -1,2 +1,2 @@
 # Attendance-Management-System
-Homework : AWP  -   Group A4 Members: LAALLAM MAHDI  - YAHIA LAOUES - FERRAH ABDRAHIM - CHEMSDINE
+Homework : AWP  - Members: LAALLAM MAHDI(a4) - YAHIA LAOUES(a4) - FERRAH ABDRAHIM(a2) - CHEMSDINE(a4) - MAOUCHE ABDERRAHMANE(a2) 
