@@ -1,19 +1,16 @@
 
-
 <?php
+// Implemented by: YAHIA LAOUES
 
-// 1. Connect to database
 $conn = new mysqli("localhost", "root", "", "attendance");
 
 if ($conn->connect_error) {
     die("Database connection failed");
 }
 
-// 2. Extract form data
 $username = $_POST['username'];
 $password = $_POST['password'];
 
-// 3. Search for the user
 $sql = "SELECT * FROM user_account WHERE username = ?";
 
 $stmt = $conn->prepare($sql);
@@ -32,15 +29,12 @@ if ($result->num_rows == 1) {
         // 5. Start session
         session_start();
 
-        // Regenerate session ID
         session_regenerate_id(true);
 
-        // Store user information
         $_SESSION['user_id'] = $user['user_id'];
         $_SESSION['username'] = $user['username'];
         $_SESSION['role'] = $user['role'];
 
-        // Redirect according to role
         if ($user['role'] == 'student') {
 
             header("Location: student.php");
